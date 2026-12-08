@@ -2,17 +2,19 @@
 
 Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目自 `3.1.0` 起由“墨韵 InkBrush”正式更名为“墨韵 InkAura”。本仓库仅提供编译完成的 JAR 与版本说明，不包含源代码。
 
-为兼容旧世界和资源，3.3.6 仍保留内部模组 ID `inkbrush`；这是正常兼容行为。旧版本目录继续保留发布时的 InkBrush 名称。
+为兼容旧世界和资源，当前版本仍保留内部模组 ID `inkbrush`；这是正常兼容行为。旧版本目录继续保留发布时的 InkBrush 名称。
 
 ## 版本下载
 
 | Minecraft | 加载器 | 模组版本 | 下载与说明 |
 | --- | --- | --- | --- |
 | 1.20.1 | Fabric | 1.0.0 | [进入 1.20.1 目录](./1.20.1/) |
-| 1.21.1 | NeoForge 21.1.250 | **3.3.6-alchemy-refine** | [下载与版本说明](./1.21.1/3.3.6-alchemy-refine/) |
+| 1.21.1 | NeoForge 21.1.250 | **3.4.0-ink-dimension-alpha（墨韵维度测试版）** | [下载与版本说明](./1.21.1/3.4.0-ink-dimension-alpha/) |
 | 1.21.11 | Forge 61.2.1 | 2.0.1.0-vfx-env（VFX + 环境联动测试版） | [进入 1.21.11 目录](./1.21.11/) |
 
 每个 Minecraft 版本均使用独立目录，其中只包含该版本的 JAR 和独立 `README.md`。请勿把不同游戏版本或不同加载器的 JAR 混用。
+
+3.4.0 Alpha 使用黑白羊毛八卦阵＋掉落龙蛋入境，首名玩家进入即关闭；破虚前无法返回，死亡和重登也不解除限制。它不包含后续的传送图纸改造。请先阅读独立版本说明并使用备份或测试存档。
 
 ## 仓库结构
 
@@ -38,9 +40,12 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 ├─ 3.3.4-alchemy-art-fix/
 │  ├─ README.md
 │  └─ inkaura-3.3.4-alchemy-art-fix+mc1.21.1-neoforge.jar
-└─ 3.3.6-alchemy-refine/
+├─ 3.3.6-alchemy-refine/
+│  ├─ README.md
+│  └─ inkaura-3.3.6-alchemy-refine+mc1.21.1-neoforge.jar
+└─ 3.4.0-ink-dimension-alpha/
    ├─ README.md
-   └─ inkaura-3.3.6-alchemy-refine+mc1.21.1-neoforge.jar
+   └─ inkaura-3.4.0-ink-dimension-alpha+mc1.21.1-neoforge.jar
 
 1.21.11/
 ├─ README.md
