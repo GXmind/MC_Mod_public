@@ -9,10 +9,12 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 | Minecraft | 加载器 | 模组版本 | 下载与说明 |
 | --- | --- | --- | --- |
 | 1.20.1 | Fabric | 1.0.0 | [进入 1.20.1 目录](./1.20.1/) |
-| 1.21.1 | NeoForge 21.1.250 | **3.4.1-portal-blueprint-alpha（传送图纸测试版）** | [下载与版本说明](./1.21.1/3.4.1-portal-blueprint-alpha/) |
+| 1.21.1 | NeoForge 21.1.250 | **3.5.0-ink-realm-block-art-alpha（墨韵方块生态测试版）** | [下载与版本说明](./1.21.1/3.5.0-ink-realm-block-art-alpha/) |
 | 1.21.11 | Forge 61.2.1 | 2.0.1.0-vfx-env（VFX + 环境联动测试版） | [进入 1.21.11 目录](./1.21.11/) |
 
 每个 Minecraft 版本均使用独立目录，其中只包含该版本的 JAR 和独立 `README.md`。请勿把不同游戏版本或不同加载器的 JAR 混用。
+
+3.5.0 Alpha 新增142方块、3种流体、十种专属群系及墨韵维度限定自然生成；原六阶丹炉造型保留。含建筑转换、灵植和功能器物，新增内容只在墨韵新区块自然生成，旧区块不重刷。14项真实服务器测试与客户端模型检查通过，仍为Alpha；大型宗门、生物与天气未完成。
 
 3.4.1 Alpha 改用开局领取的传送图纸：副手图纸＋主手龙蛋右键激活，再将激活图纸放主手右键展开阴阳裂缝门。首名玩家进入即关闭；破虚前无法返回，死亡和重登也不解除限制。旧羊毛八卦入口已停用。请先阅读独立版本说明并使用备份或测试存档。
 
@@ -25,6 +27,9 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 
 1.21.1/
 ├─ README.md
+├─ 3.5.0-ink-realm-block-art-alpha/
+│  ├─ README.md
+│  └─ inkaura-3.5.0-ink-realm-block-art-alpha+mc1.21.1-neoforge.jar
 ├─ 3.0.0/
 │  ├─ README.md
 │  └─ inkbrush-3.0.0+mc1.21.1-neoforge.jar
