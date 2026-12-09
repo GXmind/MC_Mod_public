@@ -9,12 +9,12 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 | Minecraft | 加载器 | 模组版本 | 下载与说明 |
 | --- | --- | --- | --- |
 | 1.20.1 | Fabric | 1.0.0 | [进入 1.20.1 目录](./1.20.1/) |
-| 1.21.1 | NeoForge 21.1.250 | **3.4.0-ink-dimension-alpha（墨韵维度测试版）** | [下载与版本说明](./1.21.1/3.4.0-ink-dimension-alpha/) |
+| 1.21.1 | NeoForge 21.1.250 | **3.4.1-portal-blueprint-alpha（传送图纸测试版）** | [下载与版本说明](./1.21.1/3.4.1-portal-blueprint-alpha/) |
 | 1.21.11 | Forge 61.2.1 | 2.0.1.0-vfx-env（VFX + 环境联动测试版） | [进入 1.21.11 目录](./1.21.11/) |
 
 每个 Minecraft 版本均使用独立目录，其中只包含该版本的 JAR 和独立 `README.md`。请勿把不同游戏版本或不同加载器的 JAR 混用。
 
-3.4.0 Alpha 使用黑白羊毛八卦阵＋掉落龙蛋入境，首名玩家进入即关闭；破虚前无法返回，死亡和重登也不解除限制。它不包含后续的传送图纸改造。请先阅读独立版本说明并使用备份或测试存档。
+3.4.1 Alpha 改用开局领取的传送图纸：副手图纸＋主手龙蛋右键激活，再将激活图纸放主手右键展开阴阳裂缝门。首名玩家进入即关闭；破虚前无法返回，死亡和重登也不解除限制。旧羊毛八卦入口已停用。请先阅读独立版本说明并使用备份或测试存档。
 
 ## 仓库结构
 
@@ -43,9 +43,12 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 ├─ 3.3.6-alchemy-refine/
 │  ├─ README.md
 │  └─ inkaura-3.3.6-alchemy-refine+mc1.21.1-neoforge.jar
-└─ 3.4.0-ink-dimension-alpha/
+├─ 3.4.0-ink-dimension-alpha/
+│  ├─ README.md
+│  └─ inkaura-3.4.0-ink-dimension-alpha+mc1.21.1-neoforge.jar
+└─ 3.4.1-portal-blueprint-alpha/
    ├─ README.md
-   └─ inkaura-3.4.0-ink-dimension-alpha+mc1.21.1-neoforge.jar
+   └─ inkaura-3.4.1-portal-blueprint-alpha+mc1.21.1-neoforge.jar
 
 1.21.11/
 ├─ README.md
