@@ -6,7 +6,8 @@
 
 | 模组版本 | 状态 | 下载与说明 |
 | --- | --- | --- |
-| **3.7.0-worldgen-v3-alpha.3** | **最新开发测试快照**；18群系/体积地质/宿主矿/局部林冠修正；非最终验收版 | [下载与说明](./3.7.0-worldgen-v3-alpha.3/) |
+| **3.9.0-cultivation-alpha.1** | **最新修行Alpha**；灵力/三抽一选/七系天赋/破虚往返/四类丹方 | [下载与说明](./3.9.0-cultivation-alpha.1/) |
+| **3.7.0-worldgen-v3-alpha.3** | 历史开发测试快照；18群系/体积地质/宿主矿/局部林冠修正；非最终验收版 | [下载与说明](./3.7.0-worldgen-v3-alpha.3/) |
 | **3.5.0-ink-realm-block-art-alpha** | 历史测试版；142方块、3流体、专属群系和仅墨韵维度生成，保留原六阶丹炉 | [进入 3.5.0-ink-realm-block-art-alpha](./3.5.0-ink-realm-block-art-alpha/) |
 | 3.4.1-portal-blueprint-alpha | 历史测试版；开局传送图纸、龙蛋激活、阴阳裂缝门 | [进入 3.4.1-portal-blueprint-alpha](./3.4.1-portal-blueprint-alpha/) |
 | 3.4.0-ink-dimension-alpha | 历史测试版；羊毛八卦入口与独立九境修为 | [进入 3.4.0-ink-dimension-alpha](./3.4.0-ink-dimension-alpha/) |
