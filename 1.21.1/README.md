@@ -6,7 +6,8 @@
 
 | 模组版本 | 状态 | 下载与说明 |
 | --- | --- | --- |
-| **3.5.0-ink-realm-block-art-alpha** | **最新测试版**；142方块、3流体、专属群系和仅墨韵维度生成，保留原六阶丹炉 | [进入 3.5.0-ink-realm-block-art-alpha](./3.5.0-ink-realm-block-art-alpha/) |
+| **3.7.0-worldgen-v3-alpha.3** | **最新开发测试快照**；18群系/体积地质/宿主矿/局部林冠修正；非最终验收版 | [下载与说明](./3.7.0-worldgen-v3-alpha.3/) |
+| **3.5.0-ink-realm-block-art-alpha** | 历史测试版；142方块、3流体、专属群系和仅墨韵维度生成，保留原六阶丹炉 | [进入 3.5.0-ink-realm-block-art-alpha](./3.5.0-ink-realm-block-art-alpha/) |
 | 3.4.1-portal-blueprint-alpha | 历史测试版；开局传送图纸、龙蛋激活、阴阳裂缝门 | [进入 3.4.1-portal-blueprint-alpha](./3.4.1-portal-blueprint-alpha/) |
 | 3.4.0-ink-dimension-alpha | 历史测试版；羊毛八卦入口与独立九境修为 | [进入 3.4.0-ink-dimension-alpha](./3.4.0-ink-dimension-alpha/) |
 | 3.3.6-alchemy-refine | 历史版本；炼丹 UI 与随机平衡升级、扇面/阴阳模型及水平飞行修复 | [进入 3.3.6-alchemy-refine](./3.3.6-alchemy-refine/) |
@@ -23,3 +24,5 @@ Photon 2、LDLib2 与 KilaGraph 是可选的客户端特效编辑环境，不是
 3.5.0在图纸入口基础上接入十种专属群系与材料生态，新增自然生成仅限墨韵维度的新区块。创造分类「墨韵维度·山河万物」可浏览资源；建筑转换在本维度切石机选择，灵植可种植、催熟，三种水可装桶。新版丹炉设计废弃，继续采用原六阶2×2模型。使用与验收范围请阅读独立版本说明。
 
 3.4.1 Alpha 是单程维度玩法测试包：图纸消耗龙蛋激活后，在主世界面前开启阴阳裂缝，每次只允许一人进入，破虚前不能返回。羊毛阵入口已停用。尚未迁入宗门、专属群系和专属材料；完整使用方法及验证边界请查看该版本的独立说明。
+
+新版3.7.0-alpha.3必须额外安装GeckoLib4.8.3；完整限制与测试范围以对应版本README为准。
