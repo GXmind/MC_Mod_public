@@ -6,7 +6,8 @@
 
 | 模组版本 | 状态 | 下载与说明 |
 | --- | --- | --- |
-| **3.9.1-ui-ecology-alpha.1** | **最新优化Alpha**；UI、加载计算与自然飞行优化，性能边界详见说明 | [下载与说明](./3.9.1-ui-ecology-alpha.1/) |
+| **3.9.2-block-items-alpha.1** | **最新修复Alpha**；219个方块立体物品模型与持握比例修复 | [下载与说明](./3.9.2-block-items-alpha.1/) |
+| **3.9.1-ui-ecology-alpha.1** | 历史优化Alpha；UI、加载计算与自然飞行优化，性能边界详见说明 | [下载与说明](./3.9.1-ui-ecology-alpha.1/) |
 | **3.9.0-cultivation-alpha.2** | 历史修行Alpha；新增破虚测试令，创造/命令获取 | [下载与说明](./3.9.0-cultivation-alpha.2/) |
 | **3.9.0-cultivation-alpha.1** | 历史修行Alpha；灵力/三抽一选/七系天赋/破虚往返/四类丹方 | [下载与说明](./3.9.0-cultivation-alpha.1/) |
 | **3.7.0-worldgen-v3-alpha.3** | 历史开发测试快照；18群系/体积地质/宿主矿/局部林冠修正；非最终验收版 | [下载与说明](./3.7.0-worldgen-v3-alpha.3/) |
