@@ -9,7 +9,7 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 | Minecraft | 加载器 | 模组版本 | 下载与说明 |
 | --- | --- | --- | --- |
 | 1.20.1 | Fabric | 1.0.0 | [进入 1.20.1 目录](./1.20.1/) |
-| 1.21.1 | NeoForge 21.1.250 | **3.9.2-block-items-alpha.1（方块物品栏立体显示修复）** | [下载与验证边界](./1.21.1/3.9.2-block-items-alpha.1/) |
+| 1.21.1 | NeoForge 21.1.250 | **3.10.0-forging-v2-alpha.2（万物炼器 + 150款V2建模）** | [下载与验证边界](./1.21.1/3.10.0-forging-v2-alpha.2/) |
 | 1.21.11 | Forge 61.2.1 | 2.0.1.0-vfx-env（VFX + 环境联动测试版） | [进入 1.21.11 目录](./1.21.11/) |
 
 每个 Minecraft 版本均使用独立目录，其中只包含该版本的 JAR 和独立 `README.md`。请勿把不同游戏版本或不同加载器的 JAR 混用。
@@ -33,6 +33,9 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 
 1.21.1/
 ├─ README.md
+├─ 3.10.0-forging-v2-alpha.2/
+│  ├─ README.md
+│  └─ inkaura-3.10.0-forging-v2-alpha.2+mc1.21.1-neoforge.jar
 ├─ 3.5.0-ink-realm-block-art-alpha/
 │  ├─ README.md
 │  └─ inkaura-3.5.0-ink-realm-block-art-alpha+mc1.21.1-neoforge.jar
@@ -108,4 +111,6 @@ Minecraft Java Edition 东方水墨武器模组的公开发布仓库。本项目
 
 历史 [3.9.1-ui-ecology-alpha.1](./1.21.1/3.9.1-ui-ecology-alpha.1/)：灵脉预览确认、角色属性条、成长书搜索导航、精确生成缓存及鸟类曲线巡飞。30项原生回归和正常世界UI/336格固定轨迹检查通过；首次入境慢tick、24视距、全部远处Mesh及长期多人性能仍待验证。
 
-最新 [3.9.2-block-items-alpha.1](./1.21.1/3.9.2-block-items-alpha.1/)：219个方块的物品栏立体显示、持握/地面/展示框比例修复；构建、资源及实机加载/重载通过，既有玩法与世界资源保留。
+历史 [3.9.2-block-items-alpha.1](./1.21.1/3.9.2-block-items-alpha.1/)：219个方块的物品栏立体显示、持握/地面/展示框比例修复；构建、资源及实机加载/重载通过，既有玩法与世界资源保留。
+
+最新 [3.10.0-forging-v2-alpha.2](./1.21.1/3.10.0-forging-v2-alpha.2/)：指定部件万物炼器、300独占器纹与九境套装，全部150款武器/工具/护甲精细模型升级、4800配色绑定。完整构建与本轮实际模型加载/重载检查通过；多人、实际在炼重启及长期兼容等未闭环范围保留，详见该Alpha版本说明。
